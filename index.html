@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Tech - Projeto Alura</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="acessibilidade">
+    <div class="acessibilidade-container">
+      <span>Acessibilidade:</span>
+      <button id="btn-aumentar" title="Aumentar Fonte">A+</button>
+      <button id="btn-diminuir" title="Diminuir Fonte">A-</button>
+      <button id="btn-tema">Modo Escuro</button>
+    </div>
+  </div>
+
+  <header class="cabecalho">
+    <div class="cabecalho-container">
+      <h1 class="logo">Portal Tech</h1>
+      <nav class="navegacao">
+        <ul>
+          <li><a href="#post1">Inteligência Artificial</a></li>
+          <li><a href="#post2">Tecnologia Verde</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="conteudo">
+    
+    <article class="cartao" id="post1">
+      <h2 class="cartao-titulo">O Impacto Transformador da Inteligência Artificial Generativa no Cotidiano</h2>
+      <img class="cartao-imagem" src="https://picsum.photos/id/0/800/400" alt="Tecnologia e Programação">
+      <p class="cartao-texto">
+        A Inteligência Artificial (IA) deixou de ser apenas um conceito futurista para se tornar um pilar central na transformação digital global. Atualmente, modelos de linguagem avançados e sistemas de aprendizado profundo (Deep Learning) estão redefinindo como trabalhamos, estudamos e criamos conteúdo.
+      </p>
+      <p class="cartao-texto">
+        Na área da saúde, algoritmos inteligentes já auxiliam médicos a identificar doenças em estágios prévios com precisão impressionante. No setor educacional, plataformas adaptativas personalizam o aprendizado de acordo com o ritmo de cada estudante. Além disso, no desenvolvimento de software, assistentes virtuais automatizam tarefas repetitivas, permitindo que programadores foquem em inovação e arquitetura complexa. O grande desafio atual envolve ética, segurança de dados e a garantia de que essas tecnologias continuem acessíveis a todos.
+      </p>
+      <div class="interacao">
+        <button class="btn-curtir" data-post="1">❤️ Curtir</button>
+        <span class="contador" id="likes-1">0 curtidas</span>
+      </div>
+    </article>
+
+    <article class="cartao" id="post2">
+      <h2 class="cartao-titulo">Transição Energética: Como a Tecnologia Verde Fortalece o Futuro Sustentável</h2>
+      <img class="cartao-imagem" src="https://picsum.photos/id/1043/800/400" alt="Natureza e Sustentabilidade">
+      <p class="cartao-texto">
+        Enfrentar as mudanças climáticas exige uma reformulação completa da nossa matriz energética global. É nesse cenário que as Tecnologias Verdes (CleanTechs) assumem papel decisivo, combinando inovação digital e engenharia de precisão para gerar energia limpa de maneira eficiente.
+      </p>
+      <p class="cartao-texto">
+        A evolução dos painéis solares fotovoltaicos e das turbinas eólicas é acompanhada pelo desenvolvimento de redes elétricas inteligentes (Smart Grids). Essas redes utilizam sensores de IoT (Internet das Coisas) para redistribuir a carga de energia em tempo real, evitando desperdícios e falhas de abastecimento. Aliado a baterias industriais de armazenamento contínuo, o setor caminha para substituir progressivamente os combustíveis fósseis, garantindo cidades mais limpas, sustentáveis e resilientes para as próximas gerações.
+      </p>
+      <div class="interacao">
+        <button class="btn-curtir" data-post="2">❤️ Curtir</button>
+        <span class="contador" id="likes-2">0 curtidas</span>
+      </div>
+    </article>
+
+  </main>
+
+  <footer class="rodape">
+    <p>Desenvolvido por <strong>Mateus Clemente Ferreira</strong> | Turma: <strong>1º Técnico</strong></p>
+    <p>&copy; 2026 Portal Tech. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
